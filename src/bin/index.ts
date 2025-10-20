@@ -1,6 +1,5 @@
 #!/usr/bin/env node
 import { Command } from "commander";
-import chalk from "chalk";
 import { addCommand } from "../commands/add.js";
 
 const program = new Command();
@@ -13,6 +12,6 @@ program
 program
   .command("add <component>")
   .description("Add a UI component to your project")
-  .action((component) => addCommand(component));
+  .action((component: string) => addCommand(component));
 
 program.parse();
