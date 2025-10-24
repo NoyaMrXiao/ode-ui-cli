@@ -35,3 +35,10 @@ export interface ProjectConfig {
   styling: 'css' | 'scss' | 'tailwind' | 'styled-components';
   path: string;
 }
+
+// Init命令选项类型
+export interface InitCommandOptions {
+  componentsPath?: string;
+  utilsPath?: string;
+  force?: boolean;
+}
